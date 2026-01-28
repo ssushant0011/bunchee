@@ -101,7 +101,7 @@
     "cross-env": "^7.0.3",
     "husky": "^9.0.11",
     "lint-staged": "^15.2.2",
-    "next": "^15.0.4",
+    "next": "^16.1.5",
     "picocolors": "^1.0.0",
     "prettier": "3.4.2",
     "react": "^19.0.0",
